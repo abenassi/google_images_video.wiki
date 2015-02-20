@@ -7,3 +7,9 @@ List of possible libraries to convert a bunch of images in a video:
 * OpenCV: http://opencv.org/ - Could be used to make a video from frames.
 
 * Images2gif: https://pypi.python.org/pypi/images2gif and example in https://github.com/OmarIbannez/images2gif-example - Very simple library to convert a bunch of images in a gif with same time for each image.
+
+* Pymedia: http://pymedia.org/ - Python package to deal with multimedia files
+
+* MoviePy: http://zulko.github.io/blog/2014/01/23/making-animated-gifs-from-video-files-with-python/ and http://zulko.github.io/moviepy/ - Python package to deal with movie files
+
+
